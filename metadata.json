@@ -1,0 +1,6 @@
+{
+  "name": "Beginner Fitness & Wellness",
+  "description": "A clean, modern, and beautiful fitness companion delivering progressive 30-day bodyweight home workouts and appearance self-care tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
